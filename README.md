@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-## Hi there 👋
-
 I'm Kurra Yogesh, a First-Year B.Tech Computer Science student passionate about building intelligent systems.
 
 ## 🚀 Projects
