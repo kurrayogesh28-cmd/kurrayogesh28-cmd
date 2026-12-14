@@ -1,11 +1,6 @@
 ## Hi there 👋
 
-<!--
-**kurrayogesh28-cmd/kurrayogesh28-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ## Hi there 👋
+## Hi there 👋
 
 I'm Kurra Yogesh, a First-Year B.Tech Computer Science student passionate about building intelligent systems.
 
@@ -29,5 +24,4 @@ I'm Kurra Yogesh, a First-Year B.Tech Computer Science student passionate about 
 - **Databases:** SQLite
 
 ## 📫 Connect with Me
-- **GitHub:** [kurrayogesh28-cmd](https://github.com/kurrayogesh28-cmd)...
--
+- **GitHub:** [kurrayogesh28-cmd](https://github.com/kurrayogesh28-cmd)
